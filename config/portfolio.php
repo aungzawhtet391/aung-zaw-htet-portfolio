@@ -83,7 +83,7 @@ return [
         'PHP',
         'JavaScript',
         'MySQL',
-        'PotgresSQL',
+        'PostgreSQL',
         'Tailwind CSS',
         'Bootstrap',
         'Git & GitHub',
@@ -203,7 +203,7 @@ return [
                 'Side-by-side result comparison',
             ],
             'tech' => ['Euler’s Method', 'Improved Euler’s Method', 'Runge-Kutta Method'],
-            'demo_url' => null,
+            'demo_url' => 'https://aungzawhtet391.github.io/EIR-Method-app/',
             'repo_url' => 'https://github.com/aungzawhtet391/EIR-Method-app',
         ],
         [

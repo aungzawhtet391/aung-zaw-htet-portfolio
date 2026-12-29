@@ -60,7 +60,7 @@ return [
 
     'stats' => [
         [
-            'value' => '03',
+            'value' => '04',
             'label' => 'Projects built',
             'note' => 'Academic & personal',
         ],
@@ -97,7 +97,7 @@ return [
         'lead' => 'I’m a Computer Science student who enjoys turning ideas into working web applications — from the interface in React to the server in Node.js.',
         'paragraphs' => [
             'I am in my final year at the University of Computer Studies, Pathein (UCS Pathein). My coursework and personal projects have given me hands-on practice with programming, databases, and web development.',
-            'My main tools are React.js and Node.js, along with PHP and Laravel. I have built a POS system, a numerical methods application, and a Newton’s Method solver. I enjoy practical problem solving — breaking a problem down until it works.',
+            'My main tools are React.js and Node.js, along with PHP and Laravel. I have built a POS system, a numerical methods application, a Newton’s Method solver, and a linear equation solver. I enjoy practical problem solving — breaking a problem down until it works.',
             'Right now, I am looking for a web developer internship where I can learn from a professional team, contribute to real projects, and grow as a full-stack developer.',
         ],
         'facts' => [
@@ -230,6 +230,29 @@ return [
             'demo_url' => 'https://aungzawhtet391.github.io/Newtons-Method-app/',
             'repo_url' => 'https://github.com/aungzawhtet391/Newtons-Method-app',
         ],
+        [
+            'slug' => 'linear-equation',
+            'title' => 'Linear Equation Solver',
+            'type' => 'Web App',
+            'tag' => 'Personal project',
+            'year' => '',
+            'preview' => 'linear',
+            'accent' => '#22d3ee',
+            'featured' => true,
+            'summary' => 'A simple web app that solves a system of two linear equations in two variables.',
+            'description' => 'A personal project that solves two linear equations with two unknowns and shows x and y at once.',
+            'problem' => 'Solving two equations by hand takes several steps, and one small mistake changes the answer.',
+            'solution' => 'I built a web app where the user enters the six numbers from the two equations. It removes one variable and shows the values of x and y.',
+            'features' => [
+                'Input for the six values: a, b, c, d, e and f',
+                'Solves systems of two linear equations',
+                'Shows x and y right away',
+                'Responsive layout with a modern card design',
+            ],
+            'tech' => ['JavaScript', 'HTML', 'CSS', 'Bootstrap'],
+            'demo_url' => 'https://aungzawhtet391.github.io/Linear-Equation-app/',
+            'repo_url' => 'https://github.com/aungzawhtet391/Linear-Equation-app',
+        ],
     ],
 
     'journey' => [
@@ -253,8 +276,8 @@ return [
             'period' => 'Projects',
             'type' => 'Practice',
             'title' => 'Academic & Personal Projects',
-            'org' => 'Three projects, more on the way',
-            'text' => 'Built a POS system with React.js and Node.js, an application that solves differential equations with three numerical methods, and a Newton’s Method solver.',
+            'org' => 'Four projects, more on the way',
+            'text' => 'Built a POS system with React.js and Node.js, an application that solves differential equations with three numerical methods, a Newton’s Method solver, and a linear equation solver.',
             'tags' => ['Problem solving', 'React.js', 'Node.js'],
         ],
         [
@@ -276,7 +299,7 @@ return [
             'Object-Oriented Programming',
             'Software Engineering',
         ],
-        'project_slugs' => ['pos-system', 'eir-method', 'newtons-method'],
+        'project_slugs' => ['pos-system', 'eir-method', 'newtons-method', 'linear-equation'],
         'strengths' => [
             'Problem solving',
             'Quick learner',

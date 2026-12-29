@@ -97,4 +97,31 @@
             </div>
         </div>
         @break
+    @case('linear')
+        <div class="mock mock--eir">
+            <div class="mock-chrome">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-url">linear-equation.local/solver</span>
+                <span class="mock-chrome-badge">Linear Equation</span>
+            </div>
+            <div class="mock-eir">
+                <div class="mock-eir-form">
+                    <b>Linear Equation Solver</b>
+                    <small>ax + by = c, dx + ey = f</small>
+                    <div class="mock-eir-field">a = 2, b = 3, c = 8</div>
+                    <div class="mock-eir-row"><span>d = 4</span><span>e = 1</span></div>
+                    <div class="mock-eir-row"><span>f = 7</span><span>x, y = ?</span></div>
+                    <span class="mock-btn">Solve</span>
+                </div>
+                <div class="mock-eir-result">
+                    <div class="mock-eir-result-head"><b>Solution</b><small>2 variables</small></div>
+                    <div class="mock-eir-table">
+                        <div class="mock-eir-tr mock-eir-th"><span>Value</span><span>Answer</span></div>
+                        <div class="mock-eir-tr"><span>x</span><b>1.30</b></div>
+                        <div class="mock-eir-tr"><span>y</span><b>1.80</b></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        @break
 @endswitch

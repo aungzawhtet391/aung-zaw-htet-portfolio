@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Newton's Method Application — root finder
+   ========================================================================== */
+.mock--newton {
+    background:
+        radial-gradient(60% 70% at 8% 0%, rgba(99, 102, 241, 0.5), transparent 60%),
+        radial-gradient(55% 65% at 100% 8%, rgba(168, 85, 247, 0.42), transparent 60%),
+        radial-gradient(60% 60% at 60% 110%, rgba(34, 211, 238, 0.24), transparent 60%),
+        linear-gradient(160deg, #0f172a, #1e293b);
+    color: #f8fafc;
+}
+
+.mock--newton .mock-chrome {
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.mock--newton .mock-url {
+    border-color: rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.08);
+    color: #c7d2fe;
+}
+
+.mock--newton .mock-chrome-badge {
+    background: rgba(168, 85, 247, 0.28);
+    color: #e9d5ff;
+}
+
+.mock-newton {
+    display: flex;
+    gap: 0.9em;
+    height: calc(100% - 2.4em);
+    padding: 1.1em 1.2em;
+}
+
+.mock-newton-main {
+    display: flex;
+    flex: 1.05;
+    flex-direction: column;
+    gap: 0.6em;
+    min-width: 0;
+}
+
+.mock-newton-title {
+    font-family: var(--font-display);
+    font-size: 1.55em;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    background: linear-gradient(90deg, #c7d2fe, #e9d5ff 45%, #a5f3fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.mock-newton-sub {
+    font-size: 0.68em;
+    color: #94a3b8;
+}
+
+.mock-newton-tip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6em;
+    padding: 0.5em 0.65em;
+    border-radius: 0.65em;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.06);
+    font-size: 0.62em;
+    color: #cbd5e1;
+}
+
+.mock-newton-tip em {
+    flex-shrink: 0;
+    padding: 0.35em 0.85em;
+    border-radius: 0.5em;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    font-style: normal;
+    font-weight: 600;
+    color: #fff;
+}
+
+.mock-newton-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+}
+
+.mock-newton-field small {
+    font-size: 0.6em;
+    color: #cbd5e1;
+}
+
+.mock-newton-input {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.mock-newton-input span {
+    flex: 1;
+    padding: 0.5em 0.65em;
+    border-radius: 0.55em;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.07);
+    font-family: var(--font-mono);
+    font-size: 0.66em;
+    color: #e0e7ff;
+}
+
+.mock-newton-input em {
+    flex-shrink: 0;
+    padding: 0.5em 1.1em;
+    border-radius: 0.55em;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    font-size: 0.66em;
+    font-style: normal;
+    font-weight: 600;
+    color: #fff;
+}
+
+.mock--newton .mock-btn.mock-newton-submit {
+    justify-content: center;
+    margin-top: auto;
+    border-radius: 0.6em;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: #fff;
+}
+
+.mock-newton-panel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.55em;
+    min-width: 0;
+    padding: 0.85em;
+    border-radius: 0.8em;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.mock-newton-panel-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5em;
+}
+
+.mock-newton-panel-head b {
+    font-size: 0.74em;
+    color: #f8fafc;
+}
+
+.mock-newton-panel-head small {
+    font-family: var(--font-mono);
+    font-size: 0.56em;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #94a3b8;
+}
+
+.mock-newton-result {
+    padding: 0.6em 0.65em;
+    border-radius: 0.6em;
+    border: 1px solid rgba(129, 140, 248, 0.4);
+    background: linear-gradient(180deg, rgba(99, 102, 241, 0.2), rgba(34, 211, 238, 0.08));
+    font-family: var(--font-mono);
+    font-size: 0.68em;
+    line-height: 1.75;
+    color: #e0e7ff;
+}
+
+.mock-newton-result b {
+    font-weight: 600;
+    color: #a5f3fc;
+}
+
+.mock-newton-poly {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35em;
+    margin-top: auto;
+    padding: 0.55em 0.65em;
+    border-radius: 0.6em;
+    border: 1px dashed rgba(255, 255, 255, 0.16);
+    font-family: var(--font-mono);
+    font-size: 0.58em;
+    color: #cbd5e1;
+}
+
+.mock-newton-poly b {
+    color: #e9d5ff;
+}

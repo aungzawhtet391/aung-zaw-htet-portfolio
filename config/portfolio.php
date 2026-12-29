@@ -33,7 +33,7 @@ return [
     // Add your real profile links, or leave them as null to hide them.
     'socials' => [
         'GitHub' => 'https://github.com/aungzawhtet391',
-        'LinkedIn' => 'https://www.linkedin.com/in/aungzawhtet391',
+        'LinkedIn' => 'https://www.linkedin.com/in/aung-zaw-htet-aung-zaw-htet-4a9b32280',
     ],
 
     'seo' => [

@@ -60,7 +60,7 @@ return [
 
     'stats' => [
         [
-            'value' => '02',
+            'value' => '03',
             'label' => 'Projects built',
             'note' => 'Academic & personal',
         ],
@@ -97,7 +97,7 @@ return [
         'lead' => 'I’m a Computer Science student who enjoys turning ideas into working web applications — from the interface in React to the server in Node.js.',
         'paragraphs' => [
             'I am in my final year at the University of Computer Studies, Pathein (UCS Pathein). My coursework and personal projects have given me hands-on practice with programming, databases, and web development.',
-            'My main tools are React.js and Node.js, along with PHP and Laravel. I have built a POS system and a numerical methods application. I enjoy practical problem solving — breaking a problem down until it works.',
+            'My main tools are React.js and Node.js, along with PHP and Laravel. I have built a POS system, a numerical methods application, and a Newton’s Method solver. I enjoy practical problem solving — breaking a problem down until it works.',
             'Right now, I am looking for a web developer internship where I can learn from a professional team, contribute to real projects, and grow as a full-stack developer.',
         ],
         'facts' => [
@@ -206,6 +206,30 @@ return [
             'demo_url' => null,
             'repo_url' => null,
         ],
+        [
+            'slug' => 'newtons-method',
+            'title' => 'Newton’s Method Application',
+            'type' => 'Web App',
+            'tag' => 'Personal project',
+            'year' => '',
+            'preview' => 'newton',
+            'accent' => '#a855f7',
+            'featured' => true,
+            'summary' => 'A modern web app that finds the root of a polynomial with Newton’s Method and lists each step of the iteration.',
+            'description' => 'A personal project that turns Newton’s Method into a simple step-by-step calculator with a modern interface.',
+            'problem' => 'Newton’s Method takes many repeated calculations. Doing them by hand is slow and easy to get wrong.',
+            'solution' => 'I built a web app where the user enters the polynomial degree, each term, and a starting value. The app then runs Newton’s Method and shows each x value until the answer settles.',
+            'features' => [
+                'Input for the highest exponent, up to degree 5',
+                'Input for each term and its exponent',
+                'Check button that shows a polynomial example',
+                'Newton’s Method calculation with each x value listed',
+                'Responsive layout with a modern glass card design',
+            ],
+            'tech' => ['JavaScript', 'HTML', 'CSS', 'Bootstrap'],
+            'demo_url' => 'https://aungzawhtet391.github.io/Newtons-Method-app/',
+            'repo_url' => 'https://github.com/aungzawhtet391/Newtons-Method-app',
+        ],
     ],
 
     'journey' => [
@@ -229,8 +253,8 @@ return [
             'period' => 'Projects',
             'type' => 'Practice',
             'title' => 'Academic & Personal Projects',
-            'org' => 'Two projects, more on the way',
-            'text' => 'Built a POS system with React.js and Node.js, and an application that solves differential equations with three numerical methods.',
+            'org' => 'Three projects, more on the way',
+            'text' => 'Built a POS system with React.js and Node.js, an application that solves differential equations with three numerical methods, and a Newton’s Method solver.',
             'tags' => ['Problem solving', 'React.js', 'Node.js'],
         ],
         [
@@ -252,7 +276,7 @@ return [
             'Object-Oriented Programming',
             'Software Engineering',
         ],
-        'project_slugs' => ['pos-system', 'eir-method'],
+        'project_slugs' => ['pos-system', 'eir-method', 'newtons-method'],
         'strengths' => [
             'Problem solving',
             'Quick learner',

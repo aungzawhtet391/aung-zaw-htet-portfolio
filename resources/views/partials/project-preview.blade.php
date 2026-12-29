@@ -63,4 +63,38 @@
             </div>
         </div>
         @break
+
+    @case('newton')
+        <div class="mock mock--newton">
+            <div class="mock-chrome">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-url">newtons-method.local/solver</span>
+                <span class="mock-chrome-badge">Newton’s Method</span>
+            </div>
+            <div class="mock-newton">
+                <div class="mock-newton-main">
+                    <b class="mock-newton-title">Newton’s Method</b>
+                    <small class="mock-newton-sub">Find the root of a polynomial by iteration</small>
+                    <div class="mock-newton-tip">
+                        <span>Not sure what to enter? Press check to see an example.</span>
+                        <em>Check</em>
+                    </div>
+                    <div class="mock-newton-field">
+                        <small>Enter the highest exponent you want to solve</small>
+                        <div class="mock-newton-input"><span>3</span><em>OK</em></div>
+                    </div>
+                    <span class="mock-btn mock-newton-submit">Submit</span>
+                </div>
+                <div class="mock-newton-panel">
+                    <div class="mock-newton-panel-head"><b>Result</b><small>Iterations</small></div>
+                    <div class="mock-newton-result"><b>x₁</b> = 1.500000<br><b>x₂</b> = 1.416667<br><b>x₃</b> = 1.414216</div>
+                    <div class="mock-newton-poly">
+                        <b>Example</b>
+                        <span>ax⁴ + bx³ + cx² + dx + e = 0</span>
+                        <span>degree = 3 · x₀ = 1.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        @break
 @endswitch

@@ -204,7 +204,7 @@ return [
             ],
             'tech' => ['Euler’s Method', 'Improved Euler’s Method', 'Runge-Kutta Method'],
             'demo_url' => null,
-            'repo_url' => null,
+            'repo_url' => 'https://github.com/aungzawhtet391/EIR-Method-app',
         ],
         [
             'slug' => 'newtons-method',

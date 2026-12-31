@@ -49,32 +49,33 @@
             @endif
         </div>
     </div>
-
-    @if ($isHome)
-        <div class="mobile-menu" id="mobile-menu">
-            <nav class="mobile-nav" aria-label="Mobile">
-                @foreach ($navLinks as $id => $label)
-                    <a href="#{{ $id }}" data-mobile-link>
-                        <span class="mobile-nav-index">0{{ $loop->iteration }}</span>
-                        <span class="mobile-nav-label">{{ $label }}</span>
-                        <x-icon name="arrow-up-right" :size="20" />
-                    </a>
-                @endforeach
-            </nav>
-            <div class="mobile-menu-actions">
-                <a href="{{ route('resume.show', absolute: false) }}" class="btn btn--primary btn--block" data-open-resume>
-                    <x-icon name="file-text" :size="18" />
-                    <span>View Resume</span>
-                </a>
-                <a href="{{ route('resume.download', absolute: false) }}" class="btn btn--ghost btn--block" data-download-cv>
-                    <x-icon name="download" :size="18" />
-                    <span>Download CV</span>
-                </a>
-                <a href="mailto:{{ $portfolio['email'] }}" class="mobile-email">
-                    <x-icon name="mail" :size="16" />
-                    {{ $portfolio['email'] }}
-                </a>
-            </div>
-        </div>
-    @endif
 </header>
+
+@if ($isHome)
+    {{-- Kept outside the header so the header's backdrop blur does not become the containing block for this fixed menu. --}}
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav" aria-label="Mobile">
+            @foreach ($navLinks as $id => $label)
+                <a href="#{{ $id }}" data-mobile-link>
+                    <span class="mobile-nav-index">0{{ $loop->iteration }}</span>
+                    <span class="mobile-nav-label">{{ $label }}</span>
+                    <x-icon name="arrow-up-right" :size="20" />
+                </a>
+            @endforeach
+        </nav>
+        <div class="mobile-menu-actions">
+            <a href="{{ route('resume.show', absolute: false) }}" class="btn btn--primary btn--block" data-open-resume>
+                <x-icon name="file-text" :size="18" />
+                <span>View Resume</span>
+            </a>
+            <a href="{{ route('resume.download', absolute: false) }}" class="btn btn--ghost btn--block" data-download-cv>
+                <x-icon name="download" :size="18" />
+                <span>Download CV</span>
+            </a>
+            <a href="mailto:{{ $portfolio['email'] }}" class="mobile-email">
+                <x-icon name="mail" :size="16" />
+                {{ $portfolio['email'] }}
+            </a>
+        </div>
+    </div>
+@endif
